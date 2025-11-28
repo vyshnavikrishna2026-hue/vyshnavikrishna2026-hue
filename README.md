@@ -63,8 +63,8 @@ I’m committed to daily consistent learning, hands-on projects, and building a 
 ---
 
 ## 📫 Connect with Me
-- 📧 Email: (add your professional email here)  
-- 💼 LinkedIn: (add your LinkedIn link once updated)  
+- 📧 Email: vyshnavikrishna0@gmail.com  
+- 💼 LinkedIn: www.linkedin.com/in/dvyshnavi  
 
 ---
 
